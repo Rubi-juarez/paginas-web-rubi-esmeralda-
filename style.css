@@ -1,0 +1,25 @@
+
+body{
+    background-color: rgb(99, 220, 206);
+}
+div{
+    background-color: brown;
+}
+header{
+    background-color: rgb(212, 101, 197);
+}
+footer{
+    background-color: bisque;
+} 
+img{
+    display: block;
+    margin: 20px auto;
+    width: 300px;
+    eight: auto;
+} 
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+img{
+    border: 3px solid black;
+}
